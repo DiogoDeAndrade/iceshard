@@ -1,0 +1,116 @@
+
+{
+  "buildConfiguration": "release",
+
+  "project": {
+    "name": "IceShard",
+    "includeDirs": ["."],
+    "importDirs": ["."],
+    "binDir": "./build/bin",
+    "objDir": "./build/obj",
+    "outputCartName": "iceshard.tic"
+  },
+
+  "imports": [
+    {
+      "name": "maincode",
+      "path": "./iceshard_main.lua",
+      "kind": "LuaCode"
+    },
+    {
+        "name": "sprites",
+        "path": "./iceshard_base.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "SPRITES" ]
+    },
+    {
+        "name": "palette",
+        "path": "./iceshard_base.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "PALETTE" ]
+    },
+    {
+        "name": "map",
+        "path": "./iceshard_base.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "MAP" ]
+    },
+    {
+        "name": "waveforms",
+        "path": "./iceshard_song.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "WAVEFORMS" ]
+    },
+    {
+        "name": "sfx",
+        "path": "./iceshard_song.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "SFX" ]
+    },
+    {
+        "name": "music_patterns",
+        "path": "./iceshard_song.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "MUSIC_PATTERNS" ]
+    },
+    {
+        "name": "music_tracks",
+        "path": "./iceshard_song.tic",
+        "kind": "Tic80Cartridge",
+        "chunks": [ "MUSIC_TRACKS" ]
+    }
+  ],
+"assembly": {
+    "lua": {
+    "minify": true,
+    "minification": {
+        "globalSymbolRenaming": "opt-out",
+        "renameLocalVariables": true,
+        "stripComments": true,
+        "lineBehavior": "tight2", 
+        "aliasRepeatedExpressions": true,
+        "aliasLiterals": true,
+        "packLocalDeclarations": true,
+        "simplifyExpressions": true,
+        "removeUnusedLocals": true,
+        "removeUnusedFunctions": true,
+        "functionNamesToKeep": ["TIC", "BDR", "SCN"],
+        "renameTableFields": true
+        }
+    },
+    "blocks": [
+      {
+        "asset": "maincode",
+        "chunks": ["CODE"]
+      },
+      {
+        "asset": "sprites",
+        "chunks": ["SPRITES"]
+      },
+      {
+        "asset": "palette",
+        "chunks": ["PALETTE"]
+      },
+      {
+        "asset": "map",
+        "chunks": ["MAP"]
+      },
+      {
+        "asset": "waveforms",
+        "chunks": ["WAVEFORMS"]
+      },      
+      {
+        "asset": "sfx",
+        "chunks": ["SFX"]
+      },      
+      {
+        "asset": "music_patterns",
+        "chunks": ["MUSIC_PATTERNS"]
+      },
+      {
+        "asset": "music_tracks",
+        "chunks": ["MUSIC_TRACKS"]
+      }
+    ]
+  }
+}
