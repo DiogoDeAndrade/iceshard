@@ -21,6 +21,8 @@ Runtime 4:00
 * [Hershey Vector Font] by Paul Bourke 
 
 ### Techniques
+Source available at [Iceshard Repo]
+
 * Screen 1: Particle system, scrolling tunnel effect, per-scanline palette
 * Screen 2: Scroller with polygon-based font, refraction effect (ttri with vbank texture), software raymarcher
 * Screen 3: Tunnel effect with vbank transparency, software rendered model with simple lighting
@@ -39,3 +41,4 @@ Super-duper special thanks to Jeenio for the impossible challenge he accepted!
 [Inércia 2026]:https://demozoo.org/parties/5659/
 [ticbuild]:https://github.com/thenfour/ticbuild/
 [Hershey Vector Font]:https://paulbourke.org/dataformats/hershey
+[Iceshard Repo]:https://github.com/DiogoDeAndrade/iceshard
